@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiniHelpDesk/MiniHelpDesk.csproj" />
+  <Project Path="MiniHelpDeskTests/MiniHelpDeskTests.csproj" Id="32793b8f-e5c6-4f36-8fdc-5187ef970956" />
+</Solution>
